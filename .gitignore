@@ -1,0 +1,7 @@
+# Local env file
+.env
+
+# Python
+__pycache__/
+*.pyc
+.env.local

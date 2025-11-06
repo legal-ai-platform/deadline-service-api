@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Legal Deadline Manager — Schmidt & Partner LLP</title>
+  <link rel="stylesheet" href="/static/dashboard.css" />
+</head>
+<body>
+  <!-- Top Bar: Firm Identity + Controls -->
+<header class="top-bar">
+  <!-- Firm Branding -->
+  <div class="firm-brand">
+    <div class="firm-logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+        <path d="M2 17l10 5 10-5"></path>
+        <path d="M2 12l10 5 10-5"></path>
+      </svg>
+    </div>
+    <div class="firm-info">
+      <h1>ZMA Solutions</h1>
+      <p class="firm-subtitle">AI Legal Deadline Manager • Vienna</p>
+    </div>
+  </div>
+
+  <!-- Contextual Controls -->
+  <div class="context-controls">
+    <button class="status-indicator" title="AI Sync: Healthy">
+      <span class="status-dot healthy"></span>
+      <span>Synced</span>
+    </button>
+    <button class="quick-action" title="Today’s Deadlines">📅 Today</button>
+    <button class="quick-action" title="Generate Compliance Report">📊 Reports</button>
+  </div>
+
+  <!-- User Profile -->
+  <div class="user-profile">
+    <div class="user-info">
+      <span class="user-name">Dr. Meier</span>
+      <span class="user-role">Senior Associate</span>
+    </div>
+    <button class="icon-btn" title="Notifications">🔔</button>
+    <button class="icon-btn" title="Settings">⚙️</button>
+  </div>
+</header>
+<!-- Executive Summary Panel -->
+<section class="executive-summary">
+  <!-- Urgent Actions -->
+  <div class="summary-card urgent">
+    <div class="metric-ring critical">
+      <svg viewBox="0 0 36 36" class="ring-svg">
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--border)" stroke-width="3" fill="none"/>
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--critical)" stroke-width="3" fill="none" 
+              stroke-dasharray="35, 100"/>
+      </svg>
+      <span class="ring-value">3</span>
+    </div>
+    <div class="metric-info">
+      <h3>Urgent Actions</h3>
+      <p>Due within 7 days</p>
+    </div>
+  </div>
+
+  <!-- Pending Review -->
+  <div class="summary-card pending">
+    <div class="metric-ring warning">
+      <svg viewBox="0 0 36 36" class="ring-svg">
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--border)" stroke-width="3" fill="none"/>
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--warning)" stroke-width="3" fill="none" 
+              stroke-dasharray="25, 100"/>
+      </svg>
+      <span class="ring-value">8</span>
+    </div>
+    <div class="metric-info">
+      <h3>Pending Review</h3>
+      <p>Due in 7–30 days</p>
+    </div>
+  </div>
+
+  <!-- AI Confidence -->
+  <div class="summary-card ai-confidence">
+    <div class="metric-ring ai">
+      <svg viewBox="0 0 36 36" class="ring-svg">
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--border)" stroke-width="3" fill="none"/>
+        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+              stroke="var(--accent)" stroke-width="3" fill="none" 
+              stroke-dasharray="100, 100"/>
+      </svg>
+      <span class="ring-value">100%</span>
+    </div>
+    <div class="metric-info">
+      <h3>AI Confidence</h3>
+      <p>24/24 deadlines validated</p>
+    </div>
+  </div>
+
+  <!-- Activity Feed -->
+  <div class="activity-feed">
+    <h3>Recent Activity</h3>
+    <div class="activity-item">
+      <div class="activity-icon success">✅</div>
+      <div class="activity-content">
+        <div class="activity-text">Appeal filed for Müller GmbH</div>
+        <div class="activity-time">Today, 14:30</div>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-icon email">📥</div>
+      <div class="activity-content">
+        <div class="activity-text">New deadline from email (Weber)</div>
+        <div class="activity-time">Today, 11:15</div>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-icon ai">🤖</div>
+      <div class="activity-content">
+        <div class="activity-text">AI processed 3 new deadlines</div>
+        <div class="activity-time">Yesterday</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Strategic Actions -->
+  <div class="strategic-actions">
+    <button class="btn primary">+ New Deadline</button>
+    <button class="btn secondary">📤 Sync Outlook</button>
+    <button class="btn secondary">📄 Compliance Report</button>
+  </div>
+</section>
+
+  <!-- Main Content: No Scroll, Two-Column -->
+  <main class="dashboard-main">
+    <!-- Left: Calendar (Compact) -->
+    <section class="calendar-module">
+      <h2>October 2025</h2>
+      <div class="calendar-grid">
+        <div class="weekday">M</div><div class="weekday">T</div><div class="weekday">W</div><div class="weekday">T</div><div class="weekday">F</div><div class="weekday">S</div><div class="weekday">S</div>
+        <div></div><div></div>
+        <div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+        <div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+        <div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+        <div>22</div><div>23</div><div class="today">24</div><div class="dot critical">25</div><div class="dot critical">26</div><div>27</div><div>28</div>
+        <div>29</div><div>30</div><div>31</div>
+      </div>
+    </section>
+
+    <!-- Right: Deadline List (Concise) -->
+    <section class="deadlines-module">
+      <h2>Active Deadlines</h2>
+
+      <!-- Deadline Item 1 -->
+      <div class="deadline-item critical">
+        <div class="deadline-header">
+          <div class="deadline-title">§144 ZPO – Appeal Filing</div>
+          <div class="deadline-meta">
+            <span class="client">Müller GmbH</span>
+            <span class="due">Due: Oct 26, 2025</span>
+          </div>
+        </div>
+        <div class="deadline-actions">
+          <button class="btn small outline">Snooze</button>
+          <button class="btn small primary">Complete</button>
+          <button class="btn small icon">⋯</button> <!-- Expand details -->
+        </div>
+        <!-- Collapsible Details (Hidden by Default) -->
+        <div class="deadline-details" hidden>
+          <div class="detail-row">
+            <span>Case:</span> <span>AZ 23 Cg 112/25</span>
+          </div>
+          <div class="detail-row">
+            <span>Court:</span> <span>Vienna Regional Court</span>
+          </div>
+          <div class="detail-row">
+            <span>Source:</span> <span>📧 Email (AI-Validated)</span>
+          </div>
+          <div class="detail-row">
+            <span>Assigned:</span> <span>Dr. Meier</span>
+          </div>
+          <div class="ai-insight">
+            💡 Per §144 ZPO: Appeal must be filed within 4 weeks.
+          </div>
+        </div>
+      </div>
+
+      <!-- Deadline Item 2 -->
+      <div class="deadline-item warning">
+        <div class="deadline-header">
+          <div class="deadline-title">§28 EO – Payment Plan</div>
+          <div class="deadline-meta">
+            <span class="client">Anna Berger</span>
+            <span class="due">Due: Nov 5, 2025</span>
+          </div>
+        </div>
+        <div class="deadline-actions">
+          <button class="btn small outline">Snooze</button>
+          <button class="btn small primary">Complete</button>
+          <button class="btn small icon">⋯</button>
+        </div>
+        <div class="deadline-details" hidden>
+          <div class="detail-row">
+            <span>Case:</span> <span>45 Rs 88/25</span>
+          </div>
+          <div class="detail-row">
+            <span>Court:</span> <span>District Court</span>
+          </div>
+          <div class="detail-row">
+            <span>Source:</span> <span>🏛️ Court Portal</span>
+          </div>
+          <div class="detail-row">
+            <span>Assigned:</span> <span>Dr. Huber</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deadline Item 3 -->
+      <div class="deadline-item on-track">
+        <div class="deadline-header">
+          <div class="deadline-title">§5a KSchG – Rent Notice</div>
+          <div class="deadline-meta">
+            <span class="client">Thomas Weber</span>
+            <span class="due">Due: Dec 15, 2025</span>
+          </div>
+        </div>
+        <div class="deadline-actions">
+          <button class="btn small outline">Edit</button>
+          <button class="btn small primary">Complete</button>
+          <button class="btn small icon">⋯</button>
+        </div>
+        <div class="deadline-details" hidden>
+          <div class="detail-row">
+            <span>Case:</span> <span>Lease 2025-089</span>
+          </div>
+          <div class="detail-row">
+            <span>Source:</span> <span>📝 Manual Entry</span>
+          </div>
+          <div class="detail-row">
+            <span>Assigned:</span> <span>Dr. Meier</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/dashboard.js"></script>
+</body>
+</html>

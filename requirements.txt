@@ -1,0 +1,13 @@
+fastapi==0.115.0          # newer FastAPI supports Pydantic ≥2.8
+uvicorn[standard]==0.30.6
+google-generativeai==0.4.0
+pydantic>=2.9.0
+pydantic-settings>=2.3.0
+python-dateutil==2.8.2
+python-json-logger==2.0.7
+mangum==0.17.0
+groq
+pdfplumber
+python-multipart
+sqlmodel
+psycopg2-binary
